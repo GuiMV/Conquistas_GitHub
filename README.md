@@ -1,2 +1,4 @@
 # Conquistas_GitHub
 Repositório para pegar as Conquistas do GitHub :)
+
+Objetivo: Caçar e coletar o máximo possível das conquistas (secretas) do GitHub
