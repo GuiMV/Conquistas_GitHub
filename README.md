@@ -6,3 +6,4 @@ Objetivo: Caçar e coletar o máximo possível das conquistas (secretas) do GitH
 # 1º YOLO
 # 2º Pull Shark
 # 3º Quickdraw
+"Pair Extraordinaire coautor" 
