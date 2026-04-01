@@ -3,6 +3,6 @@ Repositório para pegar as Conquistas do GitHub :)
 
 Objetivo: Caçar e coletar o máximo possível das conquistas (secretas) do GitHub
 
-1º YOLO
-2º Pull Shark
-3º Quickdraw
+# 1º YOLO
+# 2º Pull Shark
+# 3º Quickdraw
